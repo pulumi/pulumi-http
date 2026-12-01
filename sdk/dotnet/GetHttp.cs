@@ -654,6 +654,7 @@ namespace Pulumi.Http
         /// <summary>
         /// The response body returned as a string. **NOTE**: This is deprecated, use `ResponseBody` instead.
         /// </summary>
+        [Obsolete(@"Use ResponseBody instead")]
         public readonly string Body;
         /// <summary>
         /// Certificate Authority (CA) in [PEM (RFC 1421)](https://datatracker.ietf.org/doc/html/rfc1421) format.
@@ -750,7 +751,9 @@ namespace Pulumi.Http
 
             string url)
         {
+#pragma warning disable CS0618
             Body = body;
+#pragma warning restore CS0618
             CaCertPem = caCertPem;
             ClientCertPem = clientCertPem;
             ClientKeyPem = clientKeyPem;
