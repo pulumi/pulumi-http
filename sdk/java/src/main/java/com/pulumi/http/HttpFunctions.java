@@ -173,7 +173,7 @@ public final class HttpFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.http.HttpFunctions;
      * import com.pulumi.http.inputs.GetHttpArgs;
-     * import com.pulumi.null.Resource;
+     * import com.pulumi.null_.Resource;
      * import com.pulumi.command.local.Command;
      * import com.pulumi.command.local.CommandArgs;
      * import com.pulumi.std.StdFunctions;
@@ -376,7 +376,7 @@ public final class HttpFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.http.HttpFunctions;
      * import com.pulumi.http.inputs.GetHttpArgs;
-     * import com.pulumi.null.Resource;
+     * import com.pulumi.null_.Resource;
      * import com.pulumi.command.local.Command;
      * import com.pulumi.command.local.CommandArgs;
      * import com.pulumi.std.StdFunctions;
@@ -579,7 +579,7 @@ public final class HttpFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.http.HttpFunctions;
      * import com.pulumi.http.inputs.GetHttpArgs;
-     * import com.pulumi.null.Resource;
+     * import com.pulumi.null_.Resource;
      * import com.pulumi.command.local.Command;
      * import com.pulumi.command.local.CommandArgs;
      * import com.pulumi.std.StdFunctions;
@@ -782,7 +782,7 @@ public final class HttpFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.http.HttpFunctions;
      * import com.pulumi.http.inputs.GetHttpArgs;
-     * import com.pulumi.null.Resource;
+     * import com.pulumi.null_.Resource;
      * import com.pulumi.command.local.Command;
      * import com.pulumi.command.local.CommandArgs;
      * import com.pulumi.std.StdFunctions;
@@ -985,7 +985,7 @@ public final class HttpFunctions {
      * import com.pulumi.core.Output;
      * import com.pulumi.http.HttpFunctions;
      * import com.pulumi.http.inputs.GetHttpArgs;
-     * import com.pulumi.null.Resource;
+     * import com.pulumi.null_.Resource;
      * import com.pulumi.command.local.Command;
      * import com.pulumi.command.local.CommandArgs;
      * import com.pulumi.std.StdFunctions;
