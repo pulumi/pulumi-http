@@ -20,15 +20,15 @@ __all__ = [
 ]
 
 class GetHttpRetryArgsDict(TypedDict):
-    attempts: NotRequired[_builtins.int]
+    attempts: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The number of times the request is to be retried. For example, if 2 is specified, the request will be tried a maximum of 3 times.
     """
-    max_delay_ms: NotRequired[_builtins.int]
+    max_delay_ms: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The maximum delay between retry requests in milliseconds.
     """
-    min_delay_ms: NotRequired[_builtins.int]
+    min_delay_ms: NotRequired[pulumi.Input[Optional[_builtins.int]]]
     """
     The minimum delay between retry requests in milliseconds.
     """
@@ -36,13 +36,13 @@ class GetHttpRetryArgsDict(TypedDict):
 @pulumi.input_type
 class GetHttpRetryArgs:
     def __init__(__self__, *,
-                 attempts: Optional[_builtins.int] = None,
-                 max_delay_ms: Optional[_builtins.int] = None,
-                 min_delay_ms: Optional[_builtins.int] = None):
+                 attempts: pulumi.Input[Optional[_builtins.int]] = None,
+                 max_delay_ms: pulumi.Input[Optional[_builtins.int]] = None,
+                 min_delay_ms: pulumi.Input[Optional[_builtins.int]] = None):
         """
-        :param _builtins.int attempts: The number of times the request is to be retried. For example, if 2 is specified, the request will be tried a maximum of 3 times.
-        :param _builtins.int max_delay_ms: The maximum delay between retry requests in milliseconds.
-        :param _builtins.int min_delay_ms: The minimum delay between retry requests in milliseconds.
+        :param pulumi.Input[_builtins.int] attempts: The number of times the request is to be retried. For example, if 2 is specified, the request will be tried a maximum of 3 times.
+        :param pulumi.Input[_builtins.int] max_delay_ms: The maximum delay between retry requests in milliseconds.
+        :param pulumi.Input[_builtins.int] min_delay_ms: The minimum delay between retry requests in milliseconds.
         """
         if attempts is not None:
             pulumi.set(__self__, "attempts", attempts)
@@ -53,38 +53,38 @@ class GetHttpRetryArgs:
 
     @_builtins.property
     @pulumi.getter
-    def attempts(self) -> Optional[_builtins.int]:
+    def attempts(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The number of times the request is to be retried. For example, if 2 is specified, the request will be tried a maximum of 3 times.
         """
         return pulumi.get(self, "attempts")
 
     @attempts.setter
-    def attempts(self, value: Optional[_builtins.int]):
+    def attempts(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "attempts", value)
 
     @_builtins.property
     @pulumi.getter(name="maxDelayMs")
-    def max_delay_ms(self) -> Optional[_builtins.int]:
+    def max_delay_ms(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The maximum delay between retry requests in milliseconds.
         """
         return pulumi.get(self, "max_delay_ms")
 
     @max_delay_ms.setter
-    def max_delay_ms(self, value: Optional[_builtins.int]):
+    def max_delay_ms(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "max_delay_ms", value)
 
     @_builtins.property
     @pulumi.getter(name="minDelayMs")
-    def min_delay_ms(self) -> Optional[_builtins.int]:
+    def min_delay_ms(self) -> pulumi.Input[Optional[_builtins.int]]:
         """
         The minimum delay between retry requests in milliseconds.
         """
         return pulumi.get(self, "min_delay_ms")
 
     @min_delay_ms.setter
-    def min_delay_ms(self, value: Optional[_builtins.int]):
+    def min_delay_ms(self, value: pulumi.Input[Optional[_builtins.int]]):
         pulumi.set(self, "min_delay_ms", value)
 
 
